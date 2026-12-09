@@ -1,0 +1,14 @@
+{
+    "name": "pinkbook/store",
+    "description": "PinkBook Store - Sistem Penjualan Buku berbasis PHP Native dan MySQL",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "1.29.0",
+        "dompdf/dompdf": "2.0.0"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
